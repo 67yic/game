@@ -1,0 +1,122 @@
+﻿  FileName.cpp
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,20): warning C4838: 从“int”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,22): warning C4838: 从“int”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,26): warning C4838: 从“int”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,38): warning C4838: 从“int”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,49): warning C4838: 从“int”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(29,54): warning C4838: 从“bool”转换到“double”需要收缩转换
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(39,12): warning C4805: “!=”: 在操作中将类型“double”与类型“bool”混合不安全
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(41,10): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(96,22): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(117,52): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(127,43): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(128,38): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(129,44): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(132,43): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(133,44): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(134,38): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(137,43): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(138,44): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(139,38): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(142,43): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(143,44): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(144,38): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(194,62): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(206,63): warning C4244: “参数”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(217,38): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(217,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(277,43): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(296,30): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(336,22): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(337,22): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(344,22): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(345,22): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(371,21): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(372,21): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(389,51): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(390,56): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(391,51): warning C4244: “+=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(392,56): warning C4244: “-=”: 从“float”转换到“int”，可能丢失数据
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(433,17): warning C4805: “!=”: 在操作中将类型“double”与类型“bool”混合不安全
+  (编译源文件“FileName.cpp”)
+  
+C:\Users\21285\Desktop\游戏制作\Project1\Project1\cicle.hpp(434,17): warning C4805: “==”: 在操作中将类型“double”与类型“bool”混合不安全
+  (编译源文件“FileName.cpp”)
+  
+  Project1.vcxproj -> C:\Users\21285\Desktop\游戏制作\Project1\x64\Debug\Project1.exe

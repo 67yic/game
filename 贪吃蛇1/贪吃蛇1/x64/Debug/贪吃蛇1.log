@@ -1,0 +1,4 @@
+﻿  FileName.cpp
+C:\Users\21285\Desktop\游戏制作\贪吃蛇1\贪吃蛇1\FileName.cpp(145,1): warning C4715: “nandu”: 不是所有的控件路径都返回值
+C:\Users\21285\Desktop\游戏制作\贪吃蛇1\贪吃蛇1\FileName.cpp(121,1): warning C4715: “end2”: 不是所有的控件路径都返回值
+  贪吃蛇1.vcxproj -> C:\Users\21285\Desktop\游戏制作\贪吃蛇1\x64\Debug\贪吃蛇1.exe

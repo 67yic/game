@@ -1,0 +1,4 @@
+﻿  FileName.cpp
+C:\Users\21285\Desktop\游戏制作\多物体运动\多物体运动\FileName.cpp(43,15): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\21285\Desktop\游戏制作\多物体运动\多物体运动\FileName.cpp(44,12): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  多物体运动.vcxproj -> C:\Users\21285\Desktop\游戏制作\多物体运动\x64\Debug\多物体运动.exe
